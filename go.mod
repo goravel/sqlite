@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/Masterminds/squirrel v1.5.4
-	github.com/goravel/framework v1.18.1-0.20261216080656-c04aa0fac677
+	github.com/goravel/framework v1.19.0
 	github.com/ncruces/go-sqlite3 v0.35.5
 	github.com/ncruces/go-sqlite3/gormlite v0.34.0
 	github.com/spf13/cast v1.10.0
